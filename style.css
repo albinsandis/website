@@ -1,5 +1,220 @@
-body {
-	background-color: blue;
-	text-align: center;
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+
+.flex {
+	display: flex;
+	align-items: center;
+}
+
+a {
+	text-decoration: none;
+	box-shadow: inset 0 0 0 0 #818CF8;
+	color: #818CF8;
+	margin: 0 -.25rem;
+	padding: 0 .25rem;
+	transition: color .3s ease-in-out, box-shadow .3s ease-in-out;
+}
+
+a:hover {
+	box-shadow: inset 100px 0 0 0 #818CF8;
 	color: white;
+}
+
+h2 {
+	text-wrap: nowrap;
+}
+
+
+
+body {
+	background-color: #818CF8;
+	color: white;
+}
+
+
+header {
+	margin: 10vh;
+	text-align: center;
+}
+
+
+#cards-container {
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 1vh;
+}
+
+.card {
+	padding: 20px 25px;
+	width: 98vw;
+	height: fit-content;
+	background-color: #373B43;
+	border-radius: 33.5px;
+	flex-direction: row;
+	justify-content: center;
+	align-items: stretch;
+}
+
+.band-overview {
+	flex-direction: column;
+	justify-content: space-between;
+	min-width: 140px;
+}
+
+.band-name {
+	flex-direction: column;
+	align-items: flex-start;
+	align-self: flex-start;
+}
+
+.band-name img {
+	max-height: 10em; /* I have no idea why but it works */
+	border-radius: 15%;
+}
+
+.band-links {
+	width: 100%;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 1vh;
+}
+
+.link-rows {
+	flex-direction: column;
+	flex-wrap: nowrap;
+	align-items: flex-start;
+}
+
+.link-row {
+	flex-direction: column;
+	align-items: flex-start;
+}
+
+.social-media-links {
+	align-items: flex-start;
+	flex-direction: column;
+}
+
+
+.vertical-divider {
+	border: 1px solid #7E7E7E;
+	margin: 0 20px;
+	align-self: stretch;
+}
+
+
+.band-texts {
+	gap: 20px;
+	align-items: flex-start;
+}
+
+.info-text {
+	width: 33%;
+}
+
+.text-section {
+	width: 33%;
+	gap: 3vh;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: flex-start;
+	align-self: stretch;
+}
+
+.section-text {
+	height: 40%;
+}
+
+.image-text {
+	font-size: .9rem;
+	font-style: italic;
+	font-weight: 100;
+}
+
+
+footer {
+	margin-bottom: 1vh;
+}
+
+
+
+@media screen and (max-width: 900px) {
+	header {
+		margin: 5vh 0;
+	}
+
+
+	.card {
+		flex-direction: column;
+		padding: 12px 15px;
+	}
+
+
+	.band-name {
+		align-self: center;
+	}
+
+	.band-name img {
+		max-height: 1em;
+		border-radius: 15%;
+	}
+
+	.band-overview {
+		flex-direction: column;
+		padding: 0;
+		width: 100%;
+		gap: 1.5vh;
+	}
+
+	.band-links {
+		flex-direction: row;
+		justify-content: space-evenly;
+		width: 100%;
+	}
+
+	.link-rows {
+		flex-direction: row;
+		gap: 3vw;
+	}
+
+	.link-row {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+
+	.vertical-divider {
+		width: 97%;
+		margin: 2vh 0;
+	}
+
+
+	.band-texts {
+		flex-wrap: wrap;
+		gap: 0;
+		justify-content: space-between;
+		align-items: stretch;
+	}
+
+	.info-text {
+		margin-bottom: 2.5vh;
+		height: 40%;
+		width: 100%;
+	}
+
+	.text-section {
+		flex: 0 0 48%;
+		gap: 0;
+	}
+
+	.section-text {
+		margin-bottom: 2vh;
+	}
 }
